@@ -197,8 +197,8 @@ in the Software without restriction...
 **VoiceMonitor Team**
 
 - 💻 如有问题，请提交 [Issue](../../issues)
-- 📧 邮箱：（您的联系方式）
-- 🌐 网站：（您的网站）
+- 📧 邮箱：（3992314200@qq.com）
+  
 
 ## 🙏 致谢
 
