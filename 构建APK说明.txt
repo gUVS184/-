@@ -1,0 +1,41 @@
+======================================
+如何构建 APK（不需要设备）
+======================================
+
+在 Android Studio 中：
+
+1. 点击菜单栏：Build → Build Bundle(s) / APK(s) → Build APK(s)
+
+   或者使用快捷方式：
+   - 点击 Build → Generate Signed Bundle / APK
+   - 选择 APK
+   - 点击 Next
+
+2. 等待构建完成（几分钟）
+
+3. 构建成功后，右下角会弹出通知：
+   "APK(s) generated successfully"
+   点击 "locate" 可以直接打开 APK 所在文件夹
+
+4. APK 文件位置：
+   VoiceMonitor\app\build\outputs\apk\debug\app-debug.apk
+
+5. 将 app-debug.apk 复制到桌面即可
+
+======================================
+注意：构建 APK 不需要连接设备或模拟器
+======================================
+
+常见问题：
+
+Q: 提示 "No target device found"
+A: 这是运行按钮的错误。不要点击运行按钮（绿色三角形），
+   而是使用 Build 菜单构建 APK。
+
+Q: 构建需要多久？
+A: 首次构建可能需要 5-10 分钟（下载依赖），
+   之后构建只需要 1-2 分钟。
+
+Q: APK 可以直接安装吗？
+A: 可以！将 app-debug.apk 传到手机，点击安装即可。
+   首次安装需要允许"未知来源"权限。
